@@ -1,0 +1,54 @@
+[
+  {
+    "baseUrl": "https://demowebshop.tricentis.com/",
+    "productName": "14.1-inch Laptop",
+    "user": {
+      "firstName": "Test",
+      "lastName": "UserA",
+      "email": "usera+${timestamp}@mail.com",
+      "password": "Password123!"
+    },
+    "billing": {
+      "firstName": "Test",
+      "lastName": "UserA",
+      "country": "1",
+      "city": "Karachi",
+      "address": "123 Test Street",
+      "zip": "75500",
+      "phone": "+923001234567"
+    },
+    "card": {
+      "holder": "Test User",
+      "number": "4111111111111111",
+      "expMonth": "12",
+      "expYear": "2027",
+      "cvv": "123"
+    }
+  },
+  {
+    "baseUrl": "https://demowebshop.tricentis.com/",
+    "productName": "14.1-inch Laptop",
+    "user": {
+      "firstName": "Another",
+      "lastName": "UserB",
+      "email": "userb+${timestamp}@mail.com",
+      "password": "Password123!"
+    },
+    "billing": {
+      "firstName": "Another",
+      "lastName": "UserB",
+      "country": "1",
+      "city": "Lahore",
+      "address": "45 Example Ave",
+      "zip": "54000",
+      "phone": "+923001234568"
+    },
+    "card": {
+      "holder": "Another User",
+      "number": "4111111111111111",
+      "expMonth": "01",
+      "expYear": "2026",
+      "cvv": "456"
+    }
+  }
+]

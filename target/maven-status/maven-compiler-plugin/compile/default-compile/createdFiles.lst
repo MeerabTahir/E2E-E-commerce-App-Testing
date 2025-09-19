@@ -1,0 +1,6 @@
+pages\CheckoutPage.class
+pages\BasePage.class
+pages\ConfirmationPage.class
+pages\ProductPage.class
+pages\CartPage.class
+pages\HomePage.class
